@@ -6,7 +6,7 @@ Attempted to record the live meeting, but host's audio was captured
 Reviewed functionality of MakeyMakey & & WASDiFig extension board
 Reviewed the vision for the #Team-MakeyMakey:
 
-# Stage 1:
+# Stage 1: MakeyMakey Setup and Testing App
 Build a cross platform app for setup and testing of the Makey Makey
 Initial build is desktop only (MakeyMakey is USB device): Mac/Win/Linux
 Request team & other cohort members to test the desktop and provide feedback 
