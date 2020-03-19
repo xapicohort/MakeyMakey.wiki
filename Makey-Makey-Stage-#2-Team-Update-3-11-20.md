@@ -1,7 +1,8 @@
 Team Makey Makey has been meeting on Thursdays at 3pm EST, Fridays at 3PM, and we met last Tuesday at 2 PM EST.
-# Update by Brian Duck
+# Stage 2: Makey Makey Prototype Response Board - Based on the 'Cash Register' Blog Entry, Update by Brian Duck
 
 ## 3-10-20
+
 We are currently prototyping a xAPI Response board with the MakeyMakey based on a recent blog entry:
 ["Cashing In" on Design Thinking](https://makeymakey.com/blogs/blog/cashing-in-on-design-thinking-an-epic-collaboration-project)
 
