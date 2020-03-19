@@ -13,4 +13,4 @@ NOTE: There is a KNOWN ISSUE that the mouse must be OVER the app for the click t
 Review of video, and feedback on stage 1 applications published to GitHub
 
 # What you hope to accomplish in the next week
-We're looking at the LiveCode project for Stage #2 which will (act as a Learning Record Provider) and send statements to an  LRS.
+We're looking at the LiveCode project for Stage #3 which will (act as a Learning Record Provider) and send statements to an  LRS.
