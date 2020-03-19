@@ -1,5 +1,6 @@
 Team Makey Makey has been meeting on Thursdays at 3pm EST, Fridays at 3PM, and we met last Tuesday at 2 PM EST.
-# Stage 2: Makey Makey Prototype Response Board - Based on the 'Cash Register' Blog Entry, Update by Brian Duck
+# Stage 2: Makey Makey Prototype Response Board - 
+Based on the 'Cash Register' Blog Entry, Update by Brian Duck
 
 ## 3-10-20
 
