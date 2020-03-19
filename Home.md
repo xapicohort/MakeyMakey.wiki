@@ -29,7 +29,7 @@ This approach will allow stage 2 to serve as a prototype LiveCode app for
 Publish Stage 3 Applications and Source
 Test and request feedback
 
-# Stage 4:
+# Stage 4: Integration
 Integrate Makey Makey app from Stage 1 with LRP app from Stage 2
 Publish Stage 3 Applications and Source
 Test and request feedback
