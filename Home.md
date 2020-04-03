@@ -64,10 +64,10 @@ This approach will allow stage 2 to serve as a prototype LiveCode app for furthe
 * Publish Stage 3 Applications and Source
 * Test and request feedback
 
-## Applications created
-3-1. browser - edit: Validate LiveCode 6.7.0 demo project for JavaScript in Browser Widget
-3-2. WebURLloader - Validate Web Browser in LiveCode w Local Webserver
-3-3. Joanne - Inital LRS with Joanne's xAPI Wrapper Statements
+## Stage #3 Applications created
+1. browser - edit: Validate LiveCode 6.7.0 demo project for JavaScript in Browser Widget
+2. WebURLloader - Validate Web Browser in LiveCode w Local Webserver
+3. Joanne - Inital LRS with Joanne's xAPI Wrapper Statements
 
 # Stage 4: Integration
 Integrate Makey Makey app from Stage 1 with LRP app from Stage 2
