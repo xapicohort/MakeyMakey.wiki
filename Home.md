@@ -37,7 +37,9 @@ Publish Stage 3 Applications and Source Test and request feedback one testing fr
 
 * 'xAPI Wrapper - Bduck v2-1x' has been updated from Stage 3 version, url updated to modified version of HTML, CSS, JavaScript libraries for xAPI Wrapper that sends statements to Bduck's ScormCloud account.
 
-# Stage 5:  Makey Makey (beta) Prototype Response Board - Based on the 'Arcade Box' concept
+# Stage 5:  Makey Makey (beta) Prototype Response Board - 
+
+_Based on the 'Arcade Box' concept_
 
 As a response to the Stage 3 results, and known limitation, we're procuring a pre-made set of components using arcade parts via Amazon and eBay. This will allow us to construct a joystick and multi-button Response Board, but the buttons (we have tested) and joystick (also tested) will send a single statement per contact (press of button or movement of joystick), this relieves a **major concern of the alpha / ping pong ball response board.**
 
