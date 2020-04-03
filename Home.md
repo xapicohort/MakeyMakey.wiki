@@ -29,10 +29,14 @@ Build a cross platform & multiple device LRP app for xAPI
 	 (multiple platforms include Mac, Windows, Linux desktops 
 	  as well as iOS an android Tablets / Phones.)
 Identify design and architecture strategy for rapid application development / reuse
-This approach will allow stage 2 to serve as a prototype LiveCode app for 
-	 further xAPI development without a dependency on MakeyMakey
-Publish Stage 3 Applications and Source
-Test and request feedback
+This approach will allow stage 2 to serve as a prototype LiveCode app for further xAPI development without a dependency on MakeyMakey
+## Planned steps:
+* Publish Stage 3 Applications and Source
+* Test and request feedback
+
+## Applications created
+* WebURLloader - Validate Web Browser in LiveCode w Local Webserver
+* Joanne - Inital LRS with Joanne's xAPI Wrapper Statements
 
 # Stage 4: Integration
 Integrate Makey Makey app from Stage 1 with LRP app from Stage 2
