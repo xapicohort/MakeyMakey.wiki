@@ -13,7 +13,10 @@ Request team & other cohort members to test the desktop and provide feedback
 	 in the #Team-MakeyMakey slack channel
 KNOWN ISSUE: One of the default 'keys' the Makey Makey uses is a 'click.' When sending this signal by a connected Makey Makey the functions work as expected. However, during direct interaction with a mouse, any click sent to the arrow buttons or space button will ALSO register as a click, so that interaction is triggered as well.
 
-# Stage 2:  Makey Makey (alpha) Prototype Response Board - Based on the 'Cash Register' Blog Entry
+# Stage 2:  Makey Makey (alpha) Prototype Response Board 
+
+_Based on the 'Cash Register' Blog Entry_
+
 ["Cashing In" on Design Thinking: An Epic Collaboration Project](https://makeymakey.com/blogs/blog/cashing-in-on-design-thinking-an-epic-collaboration-project)
 
 From the MakeyMakey blog: "We love the innovative ways that students and educators use Makey Makey to create assistive technology! In fact, we are working on making a page to feature "accessibility" projects. This post is the perfect start if you are interested in this topic! If you don't want to miss out on project ideas..."
