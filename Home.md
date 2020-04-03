@@ -13,11 +13,13 @@ Request team & other cohort members to test the desktop and provide feedback
 	 in the #Team-MakeyMakey slack channel
 KNOWN ISSUE: One of the default 'keys' the Makey Makey uses is a 'click.' When sending this signal by a connected Makey Makey the functions work as expected. However, during direct interaction with a mouse, any click sent to the arrow buttons or space button will ALSO register as a click, so that interaction is triggered as well.
 
-# Stage 2:  Makey Makey Prototype Response Board - Based on the 'Cash Register' Blog Entry
+# Stage 2:  Makey Makey (alpha) Prototype Response Board - Based on the 'Cash Register' Blog Entry
 ["Cashing In" on Design Thinking: An Epic Collaboration Project](https://makeymakey.com/blogs/blog/cashing-in-on-design-thinking-an-epic-collaboration-project)
 
 From the MakeyMakey blog: "We love the innovative ways that students and educators use Makey Makey to create assistive technology! In fact, we are working on making a page to feature "accessibility" projects. This post is the perfect start if you are interested in this topic! If you don't want to miss out on project ideas..."
 
+KNOWN LIMITATION: 
+The Alpha Prototype Response Board is based on the 'cash register' blog entry. This board, via the MakeyMakey, will send 'events' as fast as the computer and MakeyMakey can generate them, **for as long as the contacts are held.** This is extremely **noisy,** as it will generate multiple statements in the LRS for what should be a single event. We're researching a Stage 5 solution.
 
 # Stage 3: (LRP) Learning Record Provider
 Build a cross platform & multiple device LRP app for xAPI 
@@ -31,34 +33,42 @@ Test and request feedback
 
 # Stage 4: Integration
 Integrate Makey Makey app from Stage 1 with LRP app from Stage 2
-Publish Stage 3 Applications and Source
-Test and request feedback
+Publish Stage 3 Applications and Source Test and request feedback one testing from remote users is enabled.
 
-Reviewed the current version of the Stage 1 app:
-OPERATION: Each of the standard connections for the classic Makey Makey board (as opposed to Makey Makey GO) is mapped as keyboard input and detected via a series of IF statements. LiveCode recognizes the space bar and MouseUp (click) as distinct actions and sends messages to match: 'theKey is space' or MouseUp.
+* 'xAPI Wrapper - Bduck v2-1x' has been updated from Stage 3 version, url updated to modified version of HTML, CSS, JavaScript libraries for xAPI Wrapper that sends statements to Bduck's ScormCloud account.
 
-The arrow keys are handled differently, any arrowKey triggers an arrowKey message with a parameter stored as theArrow. The code tests via a if, else if, and else logical group to determine which arrowkey was pressed: Up, Down, Left or Right. Once the if statements are complete, there is an else to pass the arrowKey, for other code to execute (if needed) and after the if there are statements that trigger no matter which arrow was pressed.
+# Stage 5:  Makey Makey (beta) Prototype Response Board - Based on the 'Arcade Box' concept
 
-Reguardless of which interaction is used, the basic premise is that an interaction will:
+As a response to the Stage 3 results, and known limitation, we're procuring a pre-made set of components using arcade parts via Amazon and eBay. This will allow us to construct a joystick and multi-button Response Board, but the buttons (we have tested) and joystick (also tested) will send a single statement per contact (press of button or movement of joystick), this relieves a **major concern of the alpha / ping pong ball response board.**
 
-Cause a beep sound, the mouseUp beeps twice -- audio feedback is provided
-Set the hilite of the related button to true -- visual feedback is provided
-We will wait 1/2 second for the visual feedback, then continue
-ALL hilited objects are reset.
+# Initial Project Plans:
+## Reviewed the current version of the Stage 1 app:
+* OPERATION: Each of the standard connections for the classic Makey Makey board (as opposed to Makey Makey GO) is mapped as keyboard input and detected via a series of IF statements. LiveCode recognizes the space bar and MouseUp (click) as distinct actions and sends messages to match: 'theKey is space' or MouseUp.
 
-Reviewed the LiveCode development environment
-Features openSource edition: LiveCode.org vs Commercial LiveCode.com
-Reviewed stage 1 app as 47 lines of code
-ReadMe added to GitHub
+* The arrow keys are handled differently, any arrowKey triggers an arrowKey message with a parameter stored as theArrow. The code tests via a if, else if, and else logical group to determine which arrowkey was pressed: Up, Down, Left or Right. Once the if statements are complete, there is an else to pass the arrowKey, for other code to execute (if needed) and after the if there are statements that trigger no matter which arrow was pressed.
+
+Regardless of which interaction is used, the basic premise is that an interaction will:
+
+* Cause a beep sound, the mouseUp beeps twice -- audio feedback is provided
+* Set the hilite of the related button to true -- visual feedback is provided
+* We will wait 1/2 second for the visual feedback, then continue
+* ALL hilited objects are reset.
+
+Reviewed the LiveCode development environment:
+* Features openSource edition: LiveCode.org vs Commercial LiveCode.com
+* Reviewed stage 1 app as 47 lines of code
+* ReadMe added to GitHub
+
 Mac / Win / Linux Applications were uploaded to gitHub:
-https://github.com/xapicohort/MakeyMakey
-Source Code was uploaded to GitHub
+* https://github.com/xapicohort/MakeyMakey
+* Source Code was uploaded to GitHub
 
 Requested other visions from attendees and encouraged participation:
-Communications board for special needs as input via MakeyMakey
-App for disabled, similar to communications board 
-Consider use case as alternative for clickers
+C* ommunications board for special needs as input via MakeyMakey
+* App for disabled, similar to communications board 
+* Consider use case as alternative for clickers
 
-decided ongoing meeting times: 
-3pm Thursdays (directly following the xAPI cohort)
-3pm Fridays (EST) will also be online as a work session
+Decided ongoing meeting times: 
+* 3pm Thursdays (directly following the xAPI cohort)
+* 3pm Fridays (EST) will also be online as a work session
+* 3PM Tuesdays (EST) will also be used as online work / review session until end of xAPI Cohort
