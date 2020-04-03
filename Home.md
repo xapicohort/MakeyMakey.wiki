@@ -42,7 +42,9 @@ This approach will allow stage 2 to serve as a prototype LiveCode app for furthe
 Integrate Makey Makey app from Stage 1 with LRP app from Stage 2
 Publish Stage 3 Applications and Source Test and request feedback one testing from remote users is enabled.
 
-* 'xAPI Wrapper - Bduck v2-1x' has been updated from Stage 3 version, url updated to modified version of HTML, CSS, JavaScript libraries for xAPI Wrapper that sends statements to Bduck's ScormCloud account.
+* 'xAPI Wrapper - Bduck v2-1x' has been updated from Stage 3 version
+* The url updated to modified version of HTML, CSS, JavaScript libraries for xAPI Wrapper 
+* Now sends statements to Bduck's ScormCloud account.
 
 # Stage 5:  Makey Makey (beta) Prototype Response Board - 
 
